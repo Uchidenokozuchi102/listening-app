@@ -1,0 +1,17 @@
+FROM python:3.10-bullseye
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ffmpeg espeak libespeak-dev build-essential python3-dev \
+    libxml2-dev libxslt1-dev zlib1g-dev ca-certificates && \
+    rm -rf /var/lib/apt/lists/*
+
+ENV PYTHONIOENCODING=UTF-8 \
+    SETUPTOOLS_USE_DISTUTILS=stdlib \
+    PIP_NO_BUILD_ISOLATION=1
+
+# 順序が重要：setuptools→numpy→aeneas（別RUNで確実に反映）
+RUN python -m pip install -U pip wheel "setuptools<60"
+RUN python -m pip install "numpy<2"
+RUN python -m pip install "aeneas==1.7.3.0"
+
+WORKDIR /work

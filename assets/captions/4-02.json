@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.04,
+    "en": "Hello, Edwardsville Industries. Joe Johnson speaking.",
+    "ja": "もしもし、エドワーズビル・インダストリーズ、ジョー・ジョンソンです。"
+  },
+  {
+    "start": 5.04,
+    "end": 13.22,
+    "en": "Hi, Joe. This is Donna. I’m calling from the airport. Were you able to finish the sales report?",
+    "ja": "やあ、ジョー。ドナよ。空港から電話してるの。営業報告書、仕上げられた？"
+  },
+  {
+    "start": 13.22,
+    "end": 17.42,
+    "en": "Yeah. I have it here. Do you want me to e-mail it to you?",
+    "ja": "ああ、ここにあるよ。メールで送ろうか？"
+  },
+  {
+    "start": 17.42,
+    "end": 28.16,
+    "en": "No. I’ll be in the office later this afternoon. I’ll get a copy from you then. I just wanted to make sure you were able to finish it.",
+    "ja": "いいわ。今日の午後遅くにオフィスに行くから、そのときにコピーをもらうわ。ちゃんと終わってるか確認したかっただけ。"
+  }
+]

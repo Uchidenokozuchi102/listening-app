@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.8,
+    "en": "Hello?",
+    "ja": "もしもし？"
+  },
+  {
+    "start": 0.8,
+    "end": 11.54,
+    "en": "Hi, honey. We’re having a birthday party for the manager here at the office, so I’ll be home late. Can you make dinner for yourself?",
+    "ja": "ねえ、あなた。オフィスでマネージャーの誕生日パーティーがあるから、帰りが遅くなるの。夕飯、自分でなんとかできる？"
+  },
+  {
+    "start": 11.54,
+    "end": 12.8,
+    "en": "No problem.",
+    "ja": "大丈夫だよ。"
+  },
+  {
+    "start": 12.8,
+    "end": 21.5,
+    "en": "Oh, I just remembered. There’s some lasagna in the refrigerator. Just put it in the oven for 20 minutes.",
+    "ja": "あ、思い出した。冷蔵庫にラザニアがあるから、オーブンで20分温めてね。"
+  },
+  {
+    "start": 21.5,
+    "end": 25.04,
+    "en": "OK. I’ll see you when you get home.",
+    "ja": "わかった。帰ってきたら会おう。"
+  }
+]

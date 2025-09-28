@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.22,
+    "en": "Hello. Maples Hotel.",
+    "ja": "もしもし、メイプルズ・ホテルでございます。"
+  },
+  {
+    "start": 3.22,
+    "end": 11.46,
+    "en": "Hello. I’m planning to have an anniversary celebration for my parents. What kinds of rooms do you have for parties?",
+    "ja": "こんにちは。両親の記念日のお祝いを計画しているのですが、パーティー用のお部屋にはどんな種類がありますか？"
+  },
+  {
+    "start": 11.46,
+    "end": 17.66,
+    "en": "Our meeting rooms hold 30 to 40 people, and we have a large hall for bigger events.",
+    "ja": "会議室は30〜40名様用がございますし、より大きなイベントには大ホールもご用意しています。"
+  },
+  {
+    "start": 17.66,
+    "end": 24.72,
+    "en": "Well, I’m not sure how many people will come, but it will probably be less than 40.",
+    "ja": "そうですか。人数はまだはっきりしませんが、おそらく40人未満になると思います。"
+  }
+]

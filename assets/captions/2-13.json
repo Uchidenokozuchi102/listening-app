@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.26,
+    "en": "That was an interesting movie.",
+    "ja": "面白い映画だったね。"
+  },
+  {
+    "start": 2.26,
+    "end": 8.38,
+    "en": "I thought the ending was surprising. I was so shocked at how it turned out.",
+    "ja": "結末が意外だった。ああなるなんてすごく驚いたよ。"
+  },
+  {
+    "start": 8.38,
+    "end": 16.18,
+    "en": "Out of the five movies that I have watched this year, this one comes close to the top. What about you?",
+    "ja": "今年見た5本の映画の中では、これはかなり上位に入るな。君は？"
+  },
+  {
+    "start": 16.18,
+    "end": 23.8,
+    "en": "I haven’t seen any other movies this year yet, so this one would be my number one for now!",
+    "ja": "今年はまだ他に映画を見てないから、今のところこれがナンバーワンかな！"
+  }
+]

@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Listening App</title>
+<style>
+  :root {
+    --bg:#fff; --fg:#111; --muted:#666; --accent:#1976d2; --highlight-bg:#e3f2fd; --border:#e5e7eb; --btn-bg:#f3f4f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0b0b0c; --fg:#efefef; --muted:#9aa0a6; --accent:#64b5f6; --highlight-bg:#132f4a; --border:#1f2937; --btn-bg:#111827; }
+  }
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,"Noto Sans JP",sans-serif;}
+  header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--border);}
+  .row{display:flex;align-items:center;gap:.5rem;padding:.5rem .75rem;flex-wrap:wrap;}
+  select,button,input,.seg{font-size:16px;}
+  button,.tbtn{background:var(--btn-bg);color:var(--fg);border:1px solid var(--border);padding:.5rem .65rem;border-radius:.6rem;}
+  button:active{transform:scale(0.98);}
+  .grow{flex:1}
+  .pill{padding:.25rem .5rem;border-radius:999px;font-size:12px;color:var(--muted);border:1px solid var(--border);}
+  .controls{gap:.4rem;}
+  .transcript{padding:.4rem .5rem 5rem;}
+  .line{padding:.45rem .5rem;border-radius:.6rem;margin:.25rem 0;border:1px solid transparent;}
+  .en{font-weight:600;line-height:1.4;}
+  .ja{color:var(--muted);line-height:1.4;margin-top:.15rem;}
+  .hidden{display:none;}
+  .footer{position:fixed;bottom:0;left:0;right:0;background:var(--bg);border-top:1px solid var(--border);padding:.5rem .5rem;}
+  .seg{min-width:2.6rem;text-align:center;}
+  .small{font-size:12px;color:var(--muted);}
+  input[type="range"]{width:100%;}
+  .ts{color:var(--muted);font-size:12px;margin-right:.4rem;}
+</style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <strong>Listening App</strong>
+    <span class="pill" id="status">Loading…</span>
+    <div class="grow"></div>
+    <label class="small">速度</label>
+    <button id="speedDown" title="速度↓">–</button>
+    <span id="speed" class="seg">1.0x</span>
+    <button id="speedUp" title="速度↑">＋</button>
+  </div>
+  <div class="row">
+    <button id="prevLesson">前</button>
+    <select id="lessonSelect" class="grow"></select>
+    <button id="nextLesson">次</button>
+    <button id="playPause">再生</button>
+    <button id="back5">⟲ 5s</button>
+    <button id="fwd5">⟳ 5s</button>
+    <button id="loopToggle" class="tbtn" title="トラックをループ">リピート: OFF</button>
+    <select id="displayMode" title="表示">
+      <option value="both">英＋日</option>
+      <option value="en">英のみ</option>
+      <option value="ja">日のみ</option>
+      <option value="off">非表示</option>
+    </select>
+  </div>
+  <div class="row">
+    <button id="abStart">A点</button>
+    <button id="abEnd">B点</button>
+    <button id="abClear">A-B解除</button>
+    <span class="small" id="abInfo">A: — / B: —</span>
+  </div>
+</header>
+
+<audio id="player" preload="metadata" controls class="hidden"></audio>
+<main class="transcript" id="transcript"></main>
+
+<div class="footer row">
+  <span class="small" id="timeInfo">00:00 / 00:00</span>
+  <div class="grow"></div>
+  <input type="range" id="seek" min="0" max="0" step="0.01" value="0" aria-label="再生位置">
+</div>
+
+<script>
+(function(){
+  const els = {
+    status: document.getElementById('status'),
+    lessonSelect: document.getElementById('lessonSelect'),
+    prevLesson: document.getElementById('prevLesson'),
+    nextLesson: document.getElementById('nextLesson'),
+    player: document.getElementById('player'),
+    playPause: document.getElementById('playPause'),
+    back5: document.getElementById('back5'),
+    fwd5: document.getElementById('fwd5'),
+    speed: document.getElementById('speed'),
+    speedUp: document.getElementById('speedUp'),
+    speedDown: document.getElementById('speedDown'),
+    transcript: document.getElementById('transcript'),
+    displayMode: document.getElementById('displayMode'),
+    abStart: document.getElementById('abStart'),
+    abEnd: document.getElementById('abEnd'),
+    abClear: document.getElementById('abClear'),
+    abInfo: document.getElementById('abInfo'),
+    timeInfo: document.getElementById('timeInfo'),
+    seek: document.getElementById('seek'),
+    loopToggle: document.getElementById('loopToggle'),
+  };
+
+  // キャッシュバスター
+  const VERSION = Date.now();
+  function withBust(url){
+    try{
+      const u = new URL(url, location.href);
+      u.searchParams.set('v', VERSION);
+      return u.toString();
+    }catch(_){
+      return url + (url.includes('?') ? '&' : '?') + 'v=' + VERSION;
+    }
+  }
+
+  const state = {
+    playlist: [],
+    lesson: null,
+    captions: [],
+    rate: load('rate', 1.0),
+    displayMode: load('displayMode','both'),
+    loop: load('loop', false),
+    aMark: null,
+    bMark: null
+  };
+
+  function save(k,v){ try{ localStorage.setItem('listen_'+k, JSON.stringify(v)); }catch(e){} }
+  function load(k, def){ try{ const v = JSON.parse(localStorage.getItem('listen_'+k)); return v ?? def; }catch(e){return def;} }
+
+  const fmt = s => {
+    const x = Math.max(0, s|0);
+    const m = (x/60)|0;
+    const ss = (x%60).toString().padStart(2,'0');
+    return `${m.toString().padStart(2,'0')}:${ss}`;
+  };
+  function toTs(s){
+    if (!Number.isFinite(s)) return '';
+    const m = Math.floor(s/60);
+    const sec = (s - m*60).toFixed(2).padStart(5,'0');
+    return `${String(m).padStart(2,'0')}:${sec}`;
+  }
+
+  init();
+
+  async function init(){
+    els.displayMode.value = state.displayMode;
+    setRate(state.rate);
+    applyLoopUI();
+
+    bindEvents();
+
+    try {
+      const res = await fetch(withBust('assets/playlist.json'), {cache:'no-store'});
+      const data = await res.json();
+      state.playlist = (data.lessons || []);
+      renderPlaylist();
+      if (state.playlist.length) await loadLesson(state.playlist[0].id);
+      else els.status.textContent = 'No lessons';
+    } catch (e) {
+      console.error(e);
+      els.status.textContent = 'playlist.jsonが読み込めません';
+    }
+  }
+
+  function bindEvents(){
+    els.playPause.addEventListener('click', togglePlay);
+    els.back5.addEventListener('click', ()=>seekRel(-5));
+    els.fwd5.addEventListener('click', ()=>seekRel(5));
+    els.speedUp.addEventListener('click', ()=>setRate(state.rate + 0.1));
+    els.speedDown.addEventListener('click', ()=>setRate(state.rate - 0.1));
+    els.lessonSelect.addEventListener('change', e=> loadLesson(e.target.value));
+    els.prevLesson.addEventListener('click', ()=> moveLesson(-1));
+    els.nextLesson.addEventListener('click', ()=> moveLesson(+1));
+
+    els.displayMode.addEventListener('change', e=>{
+      state.displayMode = e.target.value; save('displayMode', state.displayMode); applyDisplayMode();
+    });
+
+    els.loopToggle.addEventListener('click', ()=>{
+      state.loop = !state.loop; save('loop', state.loop);
+      els.player.loop = state.loop;
+      applyLoopUI();
+    });
+
+    els.abStart.addEventListener('click', ()=>{
+      state.aMark = els.player.currentTime; updateABInfo();
+    });
+    els.abEnd.addEventListener('click', ()=>{
+      state.bMark = els.player.currentTime;
+      if (state.aMark!=null && state.bMark!=null && state.bMark < state.aMark) {
+        const t = state.aMark; state.aMark = state.bMark; state.bMark = t;
+      }
+      updateABInfo();
+    });
+    els.abClear.addEventListener('click', ()=>{
+      state.aMark = null; state.bMark = null; updateABInfo();
+    });
+
+    // シークバー
+    els.seek.addEventListener('input', (e)=>{
+      const v = parseFloat(e.target.value||'0');
+      els.player.currentTime = v;
+      updateTimeUI();
+    });
+
+    // プレイヤーイベント
+    els.player.addEventListener('timeupdate', ()=>{
+      // A-Bリピートのみ
+      if (state.aMark!=null && state.bMark!=null) {
+        if (els.player.currentTime > state.bMark) {
+          els.player.currentTime = state.aMark + 0.01;
+        }
+      }
+      updateTimeUI();
+    });
+    els.player.addEventListener('loadedmetadata', ()=>{
+      els.seek.max = String(els.player.duration || 0);
+      updateTimeUI();
+    });
+    els.player.addEventListener('play', ()=> els.playPause.textContent='一時停止');
+    els.player.addEventListener('pause', ()=> els.playPause.textContent='再生');
+
+    // Media Session
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.setActionHandler('play', ()=> els.player.play());
+      navigator.mediaSession.setActionHandler('pause', ()=> els.player.pause());
+      navigator.mediaSession.setActionHandler('seekbackward', ()=> seekRel(-5));
+      navigator.mediaSession.setActionHandler('seekforward', ()=> seekRel(5));
+      navigator.mediaSession.setActionHandler('previoustrack', ()=> moveLesson(-1));
+      navigator.mediaSession.setActionHandler('nexttrack', ()=> moveLesson(+1));
+      navigator.mediaSession.setActionHandler?.('seekto', details=>{
+        if (details?.seekTime!=null) { els.player.currentTime = details.seekTime; updateTimeUI(); }
+      });
+    }
+  }
+
+  function applyLoopUI(){
+    els.loopToggle.textContent = `リピート: ${state.loop ? 'ON' : 'OFF'}`;
+    els.player.loop = state.loop;
+  }
+
+  function renderPlaylist(){
+    els.lessonSelect.innerHTML = '';
+    for (const l of state.playlist) {
+      const opt = document.createElement('option');
+      opt.value = l.id;
+      opt.textContent = l.title || l.id;
+      els.lessonSelect.appendChild(opt);
+    }
+  }
+
+  async function loadLesson(id){
+    const l = state.playlist.find(x=>x.id===id);
+    if (!l) return;
+    state.lesson = l;
+    els.lessonSelect.value = id;
+    els.status.textContent = '読み込み中…';
+    els.transcript.innerHTML = '';
+    state.captions = [];
+
+    els.player.src = withBust(l.audio);
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.metadata = new MediaMetadata({ title: l.title || l.id });
+    }
+
+    try {
+      const capRes = await fetch(withBust(l.captions), {cache:'no-store'});
+      if (!capRes.ok) throw new Error(`${capRes.status} ${capRes.statusText}`);
+      const cap = await capRes.json();
+      if (!Array.isArray(cap)) throw new Error('captions JSON must be an array []');
+
+      const toNumOrNaN = v => (v===0 || v==='0') ? 0 : (v==null || v==='') ? NaN : Number(v);
+
+      state.captions = cap.map((c,i)=>({
+        start: toNumOrNaN(c.start),
+        end:   toNumOrNaN(c.end),
+        en: c.en||'',
+        ja: c.ja||'',
+        idx: i
+      }));
+
+      if (state.captions.every(x=>Number.isFinite(x.start))) {
+        state.captions.sort((a,b)=>a.start-b.start);
+      }
+
+      renderTranscript();
+      els.status.textContent = 'OK v=' + VERSION; // 確認用
+    } catch(e) {
+      console.error('字幕読み込みエラー:', e);
+      els.status.textContent = '字幕の読み込みに失敗';
+      state.captions = [];
+      els.transcript.innerHTML = '';
+    }
+  }
+
+  function moveLesson(delta){
+    if (!state.lesson) return;
+    const idx = state.playlist.findIndex(x=>x.id===state.lesson.id);
+    let ni = idx + delta;
+    if (ni < 0) ni = state.playlist.length - 1;
+    if (ni >= state.playlist.length) ni = 0;
+    loadLesson(state.playlist[ni].id);
+  }
+
+  function renderTranscript(){
+    const frag = document.createDocumentFragment();
+    state.captions.forEach((c)=>{
+      const div = document.createElement('div');
+      div.className = 'line';
+      if (Number.isFinite(c.start)) div.dataset.start = String(c.start);
+      div.innerHTML = `
+        <div class="en">${Number.isFinite(c.start) ? `<span class="ts">[${toTs(c.start)}]</span>` : ''}${escapeHtml(c.en)}</div>
+        <div class="ja">${escapeHtml(c.ja)}</div>
+      `;
+      div.addEventListener('click', (ev)=> {
+        const ds = ev.currentTarget?.dataset?.start;
+        const t = ds!=null ? parseFloat(ds) : NaN;
+        if (Number.isFinite(t) && t >= 0) {
+          jumpTo(t + 0.01);
+        }
+      });
+      frag.appendChild(div);
+    });
+    els.transcript.innerHTML = '';
+    els.transcript.appendChild(frag);
+    applyDisplayMode();
+  }
+
+  // できるだけ通常のseekを使い、無理なら #t=xx フラグメントで再読込してジャンプ
+  function isSeekableAt(p, t){
+    try{
+      const r = p.seekable;
+      for (let i=0;i<r.length;i++){
+        if (t >= r.start(i) && t <= r.end(i)) return true;
+      }
+    }catch(_){}
+    return false;
+  }
+  function jumpTo(t){
+    const p = els.player;
+    if ((p.readyState||0) >= 1 && Number.isFinite(p.duration||NaN) && isSeekableAt(p, t)) {
+      p.currentTime = Math.min(t, p.duration||t);
+      p.play();
+    } else {
+      const base = p.src.split('#')[0]; // 既存の ?v= は保持し、#t を付与
+      p.src = base + '#t=' + t.toFixed(2);
+      p.play();
+    }
+  }
+
+  function applyDisplayMode(){
+    const mode = state.displayMode;
+    const nodes = els.transcript.querySelectorAll('.line');
+    nodes.forEach(node=>{
+      const en = node.querySelector('.en');
+      const ja = node.querySelector('.ja');
+      if (mode==='both'){ en.classList.remove('hidden'); ja.classList.remove('hidden'); }
+      if (mode==='en'){ en.classList.remove('hidden'); ja.classList.add('hidden'); }
+      if (mode==='ja'){ en.classList.add('hidden'); ja.classList.remove('hidden'); }
+      if (mode==='off'){ en.classList.add('hidden'); ja.classList.add('hidden'); }
+    });
+  }
+
+  function togglePlay(){ if (els.player.paused) els.player.play(); else els.player.pause(); }
+  function seekRel(sec){
+    const d = els.player.duration||0;
+    if (!Number.isFinite(d) || d<=0) return;
+    els.player.currentTime = Math.max(0, Math.min(d, els.player.currentTime + sec));
+    updateTimeUI();
+  }
+  function setRate(r){
+    r = Math.min(1.5, Math.max(0.5, Math.round(r*10)/10));
+    state.rate = r; save('rate', r);
+    els.player.playbackRate = r;
+    els.speed.textContent = r.toFixed(1)+'x';
+  }
+  function updateABInfo(){
+    const f = x => x==null ? '—' : (x.toFixed(2)+'s');
+    els.abInfo.textContent = `A: ${f(state.aMark)} / B: ${f(state.bMark)}`;
+  }
+  function updateTimeUI(){
+    const t = els.player.currentTime||0;
+    const d = els.player.duration||0;
+    els.timeInfo.textContent = `${fmt(t)} / ${fmt(d)}`;
+    if (Number.isFinite(d) && d>0) {
+      els.seek.max = String(d);
+      els.seek.value = String(t);
+    }
+  }
+  function escapeHtml(str){ return (str||'').replace(/[&<>"']/g, s=>({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[s])); }
+})();
+</script>
+</body>
+</html>

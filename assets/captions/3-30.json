@@ -1,0 +1,44 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.32,
+    "en": "Attention!",
+    "ja": "ご注意ください！"
+  },
+  {
+    "start": 1.32,
+    "end": 4.06,
+    "en": "And welcome to Rolling Coaster World!",
+    "ja": "ローリング・コースター・ワールドへようこそ！"
+  },
+  {
+    "start": 4.06,
+    "end": 7.32,
+    "en": "Your safety is very important to us.",
+    "ja": "お客様の安全は私たちにとって最優先です。"
+  },
+  {
+    "start": 7.32,
+    "end": 13.26,
+    "en": "Please check the height and age restrictions first before you take the ride.",
+    "ja": "ご搭乗前に、身長制限と年齢制限を必ずご確認ください。"
+  },
+  {
+    "start": 13.26,
+    "end": 17.24,
+    "en": "After boarding, make sure to put on your seat belt.",
+    "ja": "乗車後は、シートベルトをしっかりお締めください。"
+  },
+  {
+    "start": 17.24,
+    "end": 20.12,
+    "en": "Your ride will take about three minutes.",
+    "ja": "ライドは約3分間です。"
+  },
+  {
+    "start": 20.12,
+    "end": 30.8,
+    "en": "Please put all your belongings, including your smartphone, glasses, and anything in your pockets, in the basket in front of your seat!",
+    "ja": "スマートフォン、眼鏡、ポケットの中の物など、すべての所持品は座席前のバスケットにお入れください！"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.08,
+    "en": "Hi, Fred, I thought you said you would finish work early tonight. Where are you? Dinner is getting cold.",
+    "ja": "ねえフレッド、今夜は早く仕事が終わるって言ってなかった？どこにいるの？夕食が冷めちゃうよ。"
+  },
+  {
+    "start": 8.08,
+    "end": 22.4,
+    "en": "Well, I left early, but then I realized I forgot some important documents. I had to go back and get them. Now, I’m stuck in traffic. It’s going to take another half an hour to get home.",
+    "ja": "うん、早く出たんだけど、大事な書類を忘れたことに気づいて取りに戻らなきゃならなかったんだ。今は渋滞にはまってて、家に着くまであと30分はかかりそう。"
+  },
+  {
+    "start": 22.4,
+    "end": 24.7,
+    "en": "Has there been an accident?",
+    "ja": "事故でもあったの？"
+  },
+  {
+    "start": 24.7,
+    "end": 30.28,
+    "en": "No. It’s just rush hour. Everyone is driving home now.",
+    "ja": "いや、ただの帰宅ラッシュだよ。みんな今、車で帰ってるから。"
+  }
+]

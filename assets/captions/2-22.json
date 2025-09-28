@@ -1,0 +1,38 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.68,
+    "en": "Welcome to the theater!",
+    "ja": "劇場へようこそ。"
+  },
+  {
+    "start": 2.68,
+    "end": 6.68,
+    "en": "Today’s performance requires a special ticket.",
+    "ja": "本日の公演には特別チケットが必要です。"
+  },
+  {
+    "start": 6.68,
+    "end": 11.78,
+    "en": "During the show, the artists will perform new songs on stage.",
+    "ja": "上演中は、出演者がステージで新曲を披露します。"
+  },
+  {
+    "start": 11.78,
+    "end": 17.74,
+    "en": "After the show, all of the performers will come to the lobby to meet the guests.",
+    "ja": "公演後は、すべての出演者がロビーに出てお客様とお会いします。"
+  },
+  {
+    "start": 17.74,
+    "end": 21.8,
+    "en": "You can give them flowers and take photographs.",
+    "ja": "花束を渡したり、写真撮影をしたりできます。"
+  },
+  {
+    "start": 21.8,
+    "end": 26.08,
+    "en": "Now, please enjoy the show!",
+    "ja": "どうぞ公演をお楽しみください。"
+  }
+]

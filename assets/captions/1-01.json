@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.6,
+    "en": "That meal you made yesterday was delicious.",
+    "ja": "昨日作ってくれた料理、すごくおいしかったよ。"
+  },
+  {
+    "start": 6.6,
+    "end": 11.56,
+    "en": "Thanks. I made the sauce with fresh tomatoes from the garden.",
+    "ja": "ありがとう。庭で採れた新鮮なトマトでソースを作ったの。"
+  },
+  {
+    "start": 11.56,
+    "end": 16.9,
+    "en": "I especially loved the giant meatballs. Did you use some garlic?",
+    "ja": "特大のミートボールが特に気に入った。ニンニク入れた？"
+  },
+  {
+    "start": 16.9,
+    "end": 23.6,
+    "en": "No, just a lot of onions. But I did put garlic butter on the bread.",
+    "ja": "ううん、玉ねぎをたくさん入れただけ。でもパンにはガーリックバターを塗ったよ。"
+  }
+]

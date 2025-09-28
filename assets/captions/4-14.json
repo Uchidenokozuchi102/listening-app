@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 10.54,
+    "en": "Hi, Kevin. This is Felicia. I left my apron and cap on the kitchen counter when I was closing the café. Can you put them in the washing machine?",
+    "ja": "もしもし、ケビン。フェリシアよ。カフェの閉店作業のときに、エプロンと帽子をキッチンのカウンターに置きっぱなしにしちゃって。洗濯機に入れてくれる？"
+  },
+  {
+    "start": 10.54,
+    "end": 15.06,
+    "en": "Oh, I already did that. You have another pair, right?",
+    "ja": "ああ、もうやっておいたよ。替えのセット、持ってるよね？"
+  },
+  {
+    "start": 15.06,
+    "end": 19.98,
+    "en": "Yes, I only work two days this week, so that should be enough.",
+    "ja": "うん。今週は2日しか働かないから、それで足りるわ。"
+  },
+  {
+    "start": 19.98,
+    "end": 26.48,
+    "en": "OK, I’ll see you next time you work, which I think is Friday. See you then.",
+    "ja": "じゃあ、次の出勤で会おう。たしか金曜日だったよね。またね。"
+  }
+]

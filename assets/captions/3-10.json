@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.34,
+    "en": "Thank you for calling. Dr. Serrano’s Clinic.",
+    "ja": "お電話ありがとうございます。セラーノ先生のクリニックです。"
+  },
+  {
+    "start": 4.34,
+    "end": 9.24,
+    "en": "I would like to make an appointment for next Tuesday afternoon.",
+    "ja": "来週の火曜の午後で予約を取りたいのですが。"
+  },
+  {
+    "start": 9.24,
+    "end": 16.88,
+    "en": "The earliest one is at 1:45. The clinic will open at 1:45, so please do not come early.",
+    "ja": "一番早いお時間は1時45分です。クリニックは1時45分に開きますので、早めのご来院はご遠慮ください。"
+  },
+  {
+    "start": 16.88,
+    "end": 21.32,
+    "en": "OK. I’ll be there at 1:45.",
+    "ja": "わかりました。1時45分に伺います。"
+  }
+]

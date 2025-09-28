@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.62,
+    "en": "Thank you for choosing Meadowbridge International Airport, Terminal 2.",
+    "ja": "メドーブリッジ国際空港・第2ターミナルをご利用いただきありがとうございます。"
+  },
+  {
+    "start": 5.62,
+    "end": 10.16,
+    "en": "We are currently building a restaurant area in this terminal.",
+    "ja": "現在、このターミナルでは飲食エリアを建設中です。"
+  },
+  {
+    "start": 10.16,
+    "end": 18.66,
+    "en": "If you’re looking for dining options, please go to Terminal 1, where you can choose from twenty different restaurants.",
+    "ja": "お食事をご希望の方は第1ターミナルへお越しください。"
+  },
+  {
+    "start": 18.66,
+    "end": 24.98,
+    "en": "You can use the free buses to travel between Terminal 2 and Terminal 1.",
+    "ja": "20軒のレストランからお選びいただけます。"
+  },
+  {
+    "start": 24.98,
+    "end": 36.0,
+    "en": "While the Terminal 2 dining area is being constructed, the buses will run every ten minutes, instead of every fifteen minutes.",
+    "ja": "第2ターミナルと第1ターミナル間は無料バスをご利用いただけます。 第2ターミナルの飲食エリア建設中は、通常15分間隔のところ、10分間隔で運行いたします。"
+  }
+]

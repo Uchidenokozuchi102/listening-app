@@ -1,0 +1,9 @@
+tmp/
+.venv/
+node_modules/
+.DS_Store
+*.log
+
+# まとめ用の元テキストやバルク素材（公開に不要なら無視）
+assets/bulk/
+assets/text/

@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.7,
+    "en": "Hey, I heard that you started a part-time job. How’s it going?",
+    "ja": "ねえ、バイト始めたって聞いたよ。どう？"
+  },
+  {
+    "start": 5.7,
+    "end": 12.28,
+    "en": "It’s going well. I work at a restaurant, and we have many college students working there.",
+    "ja": "順調だよ。レストランで働いてて、大学生のスタッフがたくさんいるんだ。"
+  },
+  {
+    "start": 12.28,
+    "end": 16.98,
+    "en": "Are they still looking for workers? I’ve always wanted to cook.",
+    "ja": "まだ人を探してる？前から料理やってみたくて。"
+  },
+  {
+    "start": 16.98,
+    "end": 22.24,
+    "en": "I’m not sure. Tomorrow, I’ll ask about jobs in the kitchen.",
+    "ja": "わからないけど、明日、キッチンの求人があるか聞いてみるね。"
+  }
+]

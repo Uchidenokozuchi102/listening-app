@@ -1,0 +1,20 @@
+[
+  {
+    "start": 0.0,
+    "end": 13.28,
+    "en": "In the nineteenth century, the American inventor Morse did his first public experiment and successfully developed Morse code as a means of communication.",
+    "ja": "19世紀、アメリカの発明家モールスは初の公開実験を行い、通信手段としてのモールス信号を開発することに成功しました。"
+  },
+  {
+    "start": 13.28,
+    "end": 20.78,
+    "en": "Morse code spells words using different lengths of sounds or flashing lights.",
+    "ja": "モールス信号は、長さの異なる音や点滅で言葉をつづります。"
+  },
+  {
+    "start": 20.78,
+    "end": 35.6,
+    "en": "Although it’s rarely used today, people lost at sea or in the mountains where they cannot use smartphones can use Morse code to ask for help with a flashlight.",
+    "ja": "今日ではほとんど使われませんが、海で遭難したり山中でスマートフォンが使えない場合には、懐中電灯を使ってモールス信号で救助を求めることができます。"
+  }
+]

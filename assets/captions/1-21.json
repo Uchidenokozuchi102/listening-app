@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.76,
+    "en": "Kayla wants to go to France on vacation.",
+    "ja": "ケイラは休暇でフランスに行きたいと思っています。"
+  },
+  {
+    "start": 5.76,
+    "end": 11.5,
+    "en": "She will go for at least a week, so she can visit a lot of museums.",
+    "ja": "少なくとも1週間は滞在する予定なので、たくさんの博物館や美術館を訪ねることができます。"
+  },
+  {
+    "start": 11.5,
+    "end": 16.94,
+    "en": "However, there is no space available on the tours she is interested in.",
+    "ja": "しかし、彼女が興味のあるツアーには空きがありません。"
+  },
+  {
+    "start": 16.94,
+    "end": 29.84,
+    "en": "Reservations for summer tours are available, but she wants to travel when it is cold because prices are lower in the winter, and she does not enjoy hot weather.",
+    "ja": "夏のツアーなら予約できますが、彼女は冬は料金が安く、暑い天候が苦手なので、寒い時期に旅行したいのです。"
+  }
+]

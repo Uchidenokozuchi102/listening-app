@@ -1,0 +1,38 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.62,
+    "en": "Sally is a designer.",
+    "ja": "サリーはデザイナーです。"
+  },
+  {
+    "start": 2.62,
+    "end": 7.82,
+    "en": "Recently, Sally created a poster for a restaurant.",
+    "ja": "最近、レストランのポスターを作成しました。"
+  },
+  {
+    "start": 7.82,
+    "end": 13.56,
+    "en": "She used pictures and information provided by the restaurant owner.",
+    "ja": "レストランのオーナーが提供した写真や情報を使いました。"
+  },
+  {
+    "start": 13.56,
+    "end": 18.4,
+    "en": "The poster brought many new customers to the restaurant.",
+    "ja": "ポスターは多くの新しいお客さんを店に呼び込みました。"
+  },
+  {
+    "start": 18.4,
+    "end": 25.24,
+    "en": "The restaurant owner paid Sally some money, which Sally spent on new software.",
+    "ja": "オーナーはサリーに報酬を支払い、サリーはそのお金で新しいソフトウェアを購入しました。"
+  },
+  {
+    "start": 25.24,
+    "end": 31.96,
+    "en": "The software will help Sally create even better posters in the future.",
+    "ja": "そのソフトは、今後さらに良いポスターを作るのに役立ちます。"
+  }
+]

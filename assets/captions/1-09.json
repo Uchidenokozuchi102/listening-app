@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.06,
+    "en": "What is this charge on our credit card from Johnson’s Furniture?",
+    "ja": "このジョンソン家具のクレジットカードの請求、何の料金？"
+  },
+  {
+    "start": 5.06,
+    "end": 8.68,
+    "en": "Oh, that’s for the new chair that’s in the living room.",
+    "ja": "リビングにある新しい椅子の分よ。"
+  },
+  {
+    "start": 8.68,
+    "end": 18.2,
+    "en": "This is the cost of one chair? Wow! The price is so low. I wish we had bought a whole room of furniture!",
+    "ja": "これが椅子1脚の値段？わあ！すごく安いね。部屋一式買っておけばよかった！"
+  },
+  {
+    "start": 18.2,
+    "end": 24.44,
+    "en": "It was a special order, too. I got the exact fabric and color I wanted.",
+    "ja": "しかも特注だったのにね。生地も色も、ちょうど私の希望どおりにできたの。"
+  }
+]

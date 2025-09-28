@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.9,
+    "en": "Hey, Dan. Can I move the air direction of the air conditioner? It’s blowing directly on me and making me cold.",
+    "ja": "ねえ、ダン。エアコンの風向き変えてもいい？直撃で寒くてさ。"
+  },
+  {
+    "start": 7.9,
+    "end": 15.12,
+    "en": "Sure, go ahead. I don’t mind the direction of the air, and I feel a little hot in this office.",
+    "ja": "いいよ、どうぞ。僕は風向きは気にならないし、このオフィスちょっと暑く感じるんだ。"
+  },
+  {
+    "start": 15.12,
+    "end": 19.6,
+    "en": "I’ll make a cup of coffee to warm myself up. Would you like one?",
+    "ja": "体を温めるためにコーヒーいれてくるね。飲む？"
+  },
+  {
+    "start": 19.6,
+    "end": 22.76,
+    "en": "Thank you. I’d love a cup.",
+    "ja": "ありがとう。一杯いただくよ。"
+  }
+]

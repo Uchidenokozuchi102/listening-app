@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.7,
+    "en": "Hello?",
+    "ja": "もしもし？"
+  },
+  {
+    "start": 0.7,
+    "end": 10.9,
+    "en": "Hi, honey. I was just at the art gallery on 31st Street, and I found something I wanted to buy.",
+    "ja": "ねえ、あなた。31丁目のアートギャラリーに行ってて、買いたいものを見つけたの。"
+  },
+  {
+    "start": 10.9,
+    "end": 13.4,
+    "en": "Oh, really? What is it?",
+    "ja": "へえ、本当に？何を？"
+  },
+  {
+    "start": 13.4,
+    "end": 22.64,
+    "en": "A painting made by a famous French painter. It’s a little expensive, though, so I wanted to talk to you about buying it.",
+    "ja": "有名なフランス人画家の絵よ。ちょっと高いから、買う前にあなたと相談したくて。"
+  },
+  {
+    "start": 22.64,
+    "end": 29.0,
+    "en": "OK. Let’s decide if we want to buy it after I get home from work tonight.",
+    "ja": "わかった。今夜仕事から帰ってから、買うかどうか決めよう。"
+  }
+]

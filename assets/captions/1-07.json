@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.32,
+    "en": "I smell smoke, honey. Is something burning?",
+    "ja": "煙のにおいがする。何か焦げてない？"
+  },
+  {
+    "start": 6.32,
+    "end": 10.06,
+    "en": "Yeah, I left the cake in the oven for too long.",
+    "ja": "うん、ケーキをオーブンに入れっぱなしで、焼きすぎちゃった。"
+  },
+  {
+    "start": 10.06,
+    "end": 15.5,
+    "en": "Oh no. It’s totally black. I don’t think we can eat it.",
+    "ja": "うわー、真っ黒だ。これは食べられないね。"
+  },
+  {
+    "start": 15.5,
+    "end": 23.64,
+    "en": "Yeah. I guess I’ll have to start over again. Luckily, we still have enough eggs and sugar for another one.",
+    "ja": "だね。作り直すしかないな。幸い、卵と砂糖はもう一回分ある。"
+  }
+]

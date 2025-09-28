@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.2,
+    "en": "Have you studied for today’s test, Dave?",
+    "ja": "デイブ、今日のテストの勉強はした？"
+  },
+  {
+    "start": 5.2,
+    "end": 10.82,
+    "en": "I have done everything I could. I hope I can do better than yesterday.",
+    "ja": "できることは全部やったよ。昨日よりはうまくいくといいな。"
+  },
+  {
+    "start": 10.82,
+    "end": 18.78,
+    "en": "Yeah, the math test was too difficult for me. Whatever happens, today is the last day of the exam week.",
+    "ja": "だよね。数学のテストは私には難しすぎたよ。どうなっても、今日は試験週間の最終日だしね。"
+  },
+  {
+    "start": 18.78,
+    "end": 26.4,
+    "en": "That’s true. Let’s go get some ice cream to celebrate after the test this afternoon.",
+    "ja": "そうだね。午後のテストが終わったら、お祝いにアイス食べに行こう。"
+  }
+]

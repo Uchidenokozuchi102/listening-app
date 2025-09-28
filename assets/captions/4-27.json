@@ -1,0 +1,44 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.78,
+    "en": "Attention, talent show performers!",
+    "ja": "タレントショー出演者の皆さんにお知らせです。"
+  },
+  {
+    "start": 2.78,
+    "end": 10.88,
+    "en": "Because we are having some trouble on the stage, we are changing the show’s start time from 1 p.m. to 3 p.m.",
+    "ja": "ステージに不具合が発生しているため、開演時間を午後1時から午後3時に変更します。"
+  },
+  {
+    "start": 10.88,
+    "end": 13.94,
+    "en": "We have prepared waiting rooms for all of you.",
+    "ja": "皆さんのために待機室を用意しました。"
+  },
+  {
+    "start": 13.94,
+    "end": 17.02,
+    "en": "You will be divided into three different rooms.",
+    "ja": "3つの部屋に分かれてください。"
+  },
+  {
+    "start": 17.02,
+    "end": 21.44,
+    "en": "Those in the singing section, please go to room 201.",
+    "ja": "歌の部門の方は201号室、ダンスの部門の方は203号室、その他の方は205号室へお願いします。"
+  },
+  {
+    "start": 21.44,
+    "end": 25.18,
+    "en": "Those in the dance section, room 203.",
+    "ja": ""
+  },
+  {
+    "start": 25.18,
+    "end": 29.2,
+    "en": "All others, room 205.",
+    "ja": ""
+  }
+]

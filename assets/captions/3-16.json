@@ -1,0 +1,38 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.62,
+    "en": "Attention, valued customers!",
+    "ja": "お客様各位にお知らせです！"
+  },
+  {
+    "start": 2.62,
+    "end": 8.62,
+    "en": "We are happy to announce a special offer at our hardware section this weekend.",
+    "ja": "今週末、当店の工具売り場で特別キャンペーンを実施します。"
+  },
+  {
+    "start": 8.62,
+    "end": 13.82,
+    "en": "Buy any tool set and receive a ticket worth twenty dollars.",
+    "ja": "工具セットをいずれか1点お買い上げで、20ドル分のチケットを進呈。"
+  },
+  {
+    "start": 13.82,
+    "end": 23.26,
+    "en": "With this ticket, you can get any number of items with a red tag as long as their total value is twenty dollars or less.",
+    "ja": "チケットは、赤いタグの付いた商品を合計20ドル以下になる範囲で何点でもお求めいただけます。"
+  },
+  {
+    "start": 23.26,
+    "end": 27.26,
+    "en": "The deal is only for people with a membership card.",
+    "ja": "本キャンペーンは会員カードをお持ちの方限定です。"
+  },
+  {
+    "start": 27.26,
+    "end": 32.64,
+    "en": "The twenty-dollar ticket offer will end in seven days.",
+    "ja": "20ドルチケットの提供は7日後に終了します。"
+  }
+]

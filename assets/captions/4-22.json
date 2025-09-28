@@ -1,0 +1,38 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.64,
+    "en": "Tom was forty-five years old and worked at a big company.",
+    "ja": "トムは45歳で、大企業に勤めていました。"
+  },
+  {
+    "start": 5.64,
+    "end": 13.28,
+    "en": "His salary was good, but he felt unhappy and started to question his life choices.",
+    "ja": "給料は良かったのですが、幸せを感じられず、自分の選択に疑問を持ち始めました。"
+  },
+  {
+    "start": 13.28,
+    "end": 17.54,
+    "en": "One day, he decided to make a big change.",
+    "ja": "ある日、思い切って大きな決断を下します。"
+  },
+  {
+    "start": 17.54,
+    "end": 21.84,
+    "en": "He quit his job in search of more fulfilling work.",
+    "ja": "より充実した仕事を求めて退職したのです。"
+  },
+  {
+    "start": 21.84,
+    "end": 27.18,
+    "en": "He joined several of his friends who had left their jobs for the same reason.",
+    "ja": "同じ理由で会社を辞めた友人が何人かおり、トムは彼らに合流しました。"
+  },
+  {
+    "start": 27.18,
+    "end": 32.2,
+    "en": "Then, they started a business taking care of dogs.",
+    "ja": "そして、彼らは犬の世話をする事業を始めました。"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.52,
+    "en": "The weather is getting warmer lately.",
+    "ja": "最近、暖かくなってきたね。"
+  },
+  {
+    "start": 2.52,
+    "end": 6.0,
+    "en": "That’s true, but I still need to wear a coat.",
+    "ja": "そうだけど、私はまだコートが必要だな。"
+  },
+  {
+    "start": 6.0,
+    "end": 10.98,
+    "en": "Really? It was too warm to wear a coat on the train today.",
+    "ja": "ほんとに？今日は電車の中、コートは暑すぎたよ。"
+  },
+  {
+    "start": 10.98,
+    "end": 18.16,
+    "en": "I usually ride my bicycle to the office. It’s a lot colder than taking the train.",
+    "ja": "私は普段、自転車で会社に行くの。電車よりずっと寒いんだ。"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.58,
+    "en": "Thanks for coming to Citywide Apartment Rental Company.",
+    "ja": "シティワイド賃貸へようこそ。"
+  },
+  {
+    "start": 3.58,
+    "end": 12.78,
+    "en": "Hello. I’d like to see some of your apartments downtown. I have two children, so I need at least two bedrooms.",
+    "ja": "こんにちは。ダウンタウンの物件をいくつか見たいです。子どもが二人いるので、最低でも2ベッドルームが必要です。"
+  },
+  {
+    "start": 12.78,
+    "end": 21.46,
+    "en": "OK. Well, we can make an appointment with an agent, and they will take you to see some places. When are you available?",
+    "ja": "承知しました。担当者とご案内の予約をお取りします。ご都合はいかがでしょう？"
+  },
+  {
+    "start": 21.46,
+    "end": 30.08,
+    "en": "This Friday would be good. By the way, I’m hoping to find one for about $800 a month.",
+    "ja": "今週の金曜日がいいです。ちなみに、家賃は月800ドルくらいを希望しています。"
+  }
+]

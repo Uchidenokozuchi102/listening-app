@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.12,
+    "en": "Kate works at a college library.",
+    "ja": "ケイトは大学の図書館で働いています。"
+  },
+  {
+    "start": 3.12,
+    "end": 5.7,
+    "en": "She likes her job very much.",
+    "ja": "彼女は自分の仕事がとても好きです。"
+  },
+  {
+    "start": 5.7,
+    "end": 10.28,
+    "en": "Her favorite part is helping students write research papers.",
+    "ja": "いちばん好きなのは、学生が研究レポートを書くのを手助けすることです。"
+  },
+  {
+    "start": 10.28,
+    "end": 17.04,
+    "en": "She likes to help them find information, and she feels that she is making a meaningful difference.",
+    "ja": "情報探しを手伝うのが好きで、自分が意味のある貢献をしていると感じています。"
+  },
+  {
+    "start": 17.04,
+    "end": 24.0,
+    "en": "She also likes reading lots of books and working with new students every year.",
+    "ja": "毎年、新入生と一緒に仕事をしたり、たくさんの本を読んだりするのも好きです。"
+  }
+]

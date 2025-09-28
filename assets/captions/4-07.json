@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.0,
+    "en": "Hi. This is Jim Davis in Room 702. The hot water in my room isn’t working.",
+    "ja": "もしもし。702号室のジム・デイビスです。部屋のお湯が出ないんですが。"
+  },
+  {
+    "start": 7.0,
+    "end": 11.38,
+    "en": "I’m terribly sorry, sir. I’ll send the repairman up.",
+    "ja": "大変申し訳ございません。すぐに修理担当を向かわせます。"
+  },
+  {
+    "start": 11.38,
+    "end": 20.84,
+    "en": "Well, please send him quickly. I’ve just gotten here after a 10-hour flight from Europe, and I’d really like to take a shower.",
+    "ja": "できるだけ急いでください。ヨーロッパから10時間のフライトで今着いたばかりで、シャワーを浴びたいんです。"
+  },
+  {
+    "start": 20.84,
+    "end": 25.16,
+    "en": "Certainly, sir. We’ll have the water fixed shortly.",
+    "ja": "かしこまりました。まもなくお湯が出るようにいたします。"
+  }
+]

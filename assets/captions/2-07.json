@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.62,
+    "en": "How was your trip to Rome, Grant?",
+    "ja": "ローマ旅行はどうだった、グラント？"
+  },
+  {
+    "start": 4.62,
+    "end": 13.06,
+    "en": "It was fun. Oh, guess what? I’m going to be on TV there, in a commercial for a restaurant.",
+    "ja": "楽しかったよ。あ、聞いてよ。向こうのテレビに出ることになったんだ。レストランのコマーシャルにね。"
+  },
+  {
+    "start": 13.06,
+    "end": 16.1,
+    "en": "Really? How did that happen?",
+    "ja": "ほんとに？どうしてそんなことに？"
+  },
+  {
+    "start": 16.1,
+    "end": 26.12,
+    "en": "I was having lunch at the restaurant when they were making the commercial, so they filmed me, too. I also got lunch for free.",
+    "ja": "そのレストランでちょうどCMを撮影してたときに昼食を食べてて、ついでに僕も撮られたんだ。しかもランチはタダになったよ。"
+  }
+]

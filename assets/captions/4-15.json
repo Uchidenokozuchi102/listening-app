@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.56,
+    "en": "How did the presentation go today? I’m sorry that I couldn’t make it.",
+    "ja": "今日のプレゼン、どうだった？行けなくてごめんね。"
+  },
+  {
+    "start": 5.56,
+    "end": 11.8,
+    "en": "I believe our client liked it. Don’t worry about missing it. We heard your car broke down.",
+    "ja": "クライアントは気に入ってくれたと思うよ。来られなかったことは気にしないで。車が故障したって聞いたよ。"
+  },
+  {
+    "start": 11.8,
+    "end": 19.5,
+    "en": "Yes. I have to go to the repair shop and get my car after work. Taylor will give me a ride.",
+    "ja": "うん。仕事のあとで修理工場に取りに行かないといけないの。テイラーが送ってくれる予定。"
+  },
+  {
+    "start": 19.5,
+    "end": 24.96,
+    "en": "I hope they have fixed it. You need your car to see your clients tomorrow.",
+    "ja": "直ってるといいね。明日は顧客先に行くのに車が必要だろうし。"
+  }
+]

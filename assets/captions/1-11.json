@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 12.58,
+    "en": "Excuse me. I need some colored pencils for a school project. It’s an ocean scene, so I need a lot of different colors.",
+    "ja": "すみません。学校のプロジェクトで色鉛筆が必要なんです。海の風景なので、いろいろな色がたくさん要ります。"
+  },
+  {
+    "start": 12.58,
+    "end": 19.04,
+    "en": "We have a nice set of 72 colors in a special case. It’s $100.",
+    "ja": "72色入りの良いセットがあって、専用ケース付きです。お値段は100ドルです。"
+  },
+  {
+    "start": 19.04,
+    "end": 23.48,
+    "en": "That’s a bit expensive. Do you have something cheaper?",
+    "ja": "ちょっと高いですね。もう少し安いものはありますか？"
+  },
+  {
+    "start": 23.48,
+    "end": 31.08,
+    "en": "Sure. This set has fewer colors, and the pencils are short, but it’s still very nice.",
+    "ja": "もちろん。こちらは色数が少なく、鉛筆も短めですが、十分良いセットですよ。"
+  }
+]

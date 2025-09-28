@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 5.02,
+    "en": "Happy Town Tours. How can I help you?",
+    "ja": "ハッピータウン・ツアーズでございます。どのようなご用件でしょうか。"
+  },
+  {
+    "start": 5.02,
+    "end": 11.9,
+    "en": "I’d like to take the night bus tour of the city tonight. It’ll be three friends and me.",
+    "ja": "今夜の夜間バス市内ツアーに参加したいんですが。友人3人と私の4人です。"
+  },
+  {
+    "start": 11.9,
+    "end": 20.6,
+    "en": "I’m sorry, sir, but we don’t have any seats left tonight. We do have some available tomorrow, though.",
+    "ja": "申し訳ございません、今夜は満席でございます。ただ、明日でしたら空席がございます。"
+  },
+  {
+    "start": 20.6,
+    "end": 29.84,
+    "en": "That’s no good. We’ll be going to another city in the morning. I guess we’ll have to make other plans for tonight. Thanks anyway.",
+    "ja": "それは困ったな。明日の朝には別の街へ行くんです。じゃあ今夜は別の予定を考えます。ありがとうございます。"
+  }
+]

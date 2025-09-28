@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.5,
+    "en": "John, can you take a look at my computer? It won’t connect to the Internet.",
+    "ja": "ジョン、私のパソコン見てくれる？インターネットに接続できないの。"
+  },
+  {
+    "start": 7.5,
+    "end": 12.06,
+    "en": "Sure. Have you used the computer on another floor recently?",
+    "ja": "いいよ。最近、別のフロアでそのパソコン使った？"
+  },
+  {
+    "start": 12.06,
+    "end": 18.28,
+    "en": "Yes, I had a meeting on the third floor, and it hasn’t been working since I got back.",
+    "ja": "うん、3階で会議があって、戻ってきてからずっとつながらないの。"
+  },
+  {
+    "start": 18.28,
+    "end": 28.64,
+    "en": "It looks like your computer is still trying to connect to another Wi-Fi access point. You should select the access point by hand.",
+    "ja": "どうやら別のWi‑Fiアクセスポイントにまだつなごうとしてるみたいだね。手動でアクセスポイントを選択するといいよ。"
+  }
+]

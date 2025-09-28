@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 9.74,
+    "en": "Hi, Carry. Do you want to go to see the movie A Big Thunder next Saturday? I’ve got three free tickets.",
+    "ja": "やあ、キャリー。来週の土曜に映画『ア・ビッグ・サンダー』見に行かない？無料チケットが3枚あるんだ。"
+  },
+  {
+    "start": 9.74,
+    "end": 14.5,
+    "en": "Thank you. I’d love to! What will you do with the other ticket?",
+    "ja": "ありがとう、行きたい！もう1枚はどうするの？"
+  },
+  {
+    "start": 14.5,
+    "end": 19.58,
+    "en": "I haven’t decided yet. Do you know anyone who wants to see it?",
+    "ja": "まだ決めてないんだ。見たがってる人、誰か知ってる？"
+  },
+  {
+    "start": 19.58,
+    "end": 26.92,
+    "en": "I know my brother Kevin would love to see it. We were just talking about the movie last night.",
+    "ja": "弟のケビンなら絶対見たがるよ。昨夜ちょうどその映画の話をしてたの。"
+  }
+]

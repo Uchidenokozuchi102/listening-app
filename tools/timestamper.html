@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caption Timestamper</title>
+<style>
+body{font-family:system-ui,Roboto,"Noto Sans JP",sans-serif;margin:0;padding:1rem;line-height:1.5}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+button,input,textarea,select{font-size:16px}
+textarea{width:100%;min-height:140px}
+#lines{white-space:pre-wrap;border:1px solid #ddd;padding:.5rem;border-radius:.5rem}
+.line{padding:.25rem .4rem;margin:.15rem 0;border-left:4px solid #ddd}
+.line.active{background:#e3f2fd;border-left-color:#1976d2}
+.small{font-size:12px;color:#666}
+</style>
+</head>
+<body>
+<h2>Caption Timestamper</h2>
+<div class="row">
+  <input type="file" id="file" accept="audio/*">
+  <button id="play">▶︎/⏸</button>
+  <button id="mark">次の行</button>
+  <button id="undo">戻す</button>
+  <button id="finish">終了(JSON出力)</button>
+  <label>速度</label>
+  <button id="spd-">–</button><span id="spd">1.0x</span><button id="spd+">＋</button>
+</div>
+<audio id="audio" controls style="width:100%;margin:.5rem 0;"></audio>
+
+<p class="small">英日ペースト欄（「英|日」または1行ずつ交互でもOK）</p>
+<textarea id="raw" placeholder="例：&#10;Hello.|やあ。&#10;How are you?|元気？"></textarea>
+<div class="row" style="margin:.5rem 0;">
+  <button id="parse">行を読み込む</button>
+</div>
+
+<div id="lines"></div>
+
+<h3>JSON</h3>
+<textarea id="out" placeholder="出力がここに表示されます"></textarea>
+
+<script>
+const els = {
+  file: document.getElementById('file'),
+  audio: document.getElementById('audio'),
+  play: document.getElementById('play'),
+  mark: document.getElementById('mark'),
+  undo: document.getElementById('undo'),
+  finish: document.getElementById('finish'),
+  raw: document.getElementById('raw'),
+  parse: document.getElementById('parse'),
+  lines: document.getElementById('lines'),
+  out: document.getElementById('out'),
+  spdUp: document.getElementById('spd+'),
+  spdDown: document.getElementById('spd-'),
+  spd: document.getElementById('spd'),
+};
+let items = []; // [{en,ja,start,end}]
+let idx = 0;
+let starts = [];
+
+function renderList(){
+  els.lines.innerHTML = '';
+  items.forEach((it,i)=>{
+    const div = document.createElement('div');
+    div.className = 'line'+(i===idx?' active':'');
+    div.textContent = `${i+1}. ${it.en} / ${it.ja}`;
+    els.lines.appendChild(div);
+  });
+}
+
+els.parse.addEventListener('click', ()=>{
+  const lines = els.raw.value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
+  const tmp = [];
+  for (const line of lines) {
+    if (line.includes('|')) {
+      const [en, ja] = line.split('|').map(s=>s.trim());
+      tmp.push({en,ja,start:null,end:null});
+    } else {
+      if (!tmp._buf) tmp._buf = {};
+      if (!tmp._buf.en) { tmp._buf.en = line; }
+      else { tmp.push({ en: tmp._buf.en, ja: line, start:null, end:null }); tmp._buf = {}; }
+    }
+  }
+  if (tmp._buf && tmp._buf.en) { alert('最後の英行に対応する日行がありません'); return; }
+  // 特例: 1-29のQuestion行を除外
+  items = tmp.filter(it => !/^☆☆?Question/i.test(it.en) && !/^Question:/i.test(it.en));
+  idx = 0; starts = [];
+  renderList();
+});
+
+els.file.addEventListener('change', e=>{
+  const f = e.target.files[0];
+  if (!f) return;
+  els.audio.src = URL.createObjectURL(f);
+});
+els.play.addEventListener('click', ()=> els.audio.paused ? els.audio.play() : els.audio.pause());
+els.spdUp.addEventListener('click', ()=> setRate(els.audio.playbackRate + 0.1));
+els.spdDown.addEventListener('click', ()=> setRate(els.audio.playbackRate - 0.1));
+function setRate(r){ r = Math.max(0.5, Math.min(1.5, Math.round(r*10)/10)); els.audio.playbackRate = r; els.spd.textContent = r.toFixed(1)+'x'; }
+
+els.mark.addEventListener('click', ()=>{
+  if (idx >= items.length) return;
+  const t = Math.max(0, els.audio.currentTime);
+  starts.push(t);
+  const k = starts.length - 2;
+  if (k >= 0) items[k].end = t;
+  items[starts.length - 1].start = t;
+  idx = Math.min(items.length - 1, idx + 1);
+  renderList();
+});
+
+els.undo.addEventListener('click', ()=>{
+  if (!starts.length) return;
+  const lastStart = starts.pop();
+  const k = starts.length;
+  if (k >= 0 && items[k]) { items[k].start = lastStart ?? null; items[k].end = null; }
+  idx = Math.max(0, idx - 1);
+  renderList();
+});
+
+els.finish.addEventListener('click', ()=>{
+  if (!items.length) return;
+  const dur = els.audio.duration || (starts[starts.length-1]||0)+3;
+  const last = items.length - 1;
+  if (items[last].end == null) items[last].end = dur;
+  const out = items.map(it=>({
+    start: Number(it.start||0).toFixed(2)*1,
+    end: Number(it.end||0).toFixed(2)*1,
+    en: it.en, ja: it.ja
+  }));
+  els.out.value = JSON.stringify(out, null, 2);
+});
+</script>
+</body>
+</html>

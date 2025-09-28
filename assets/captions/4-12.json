@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.54,
+    "en": "Welcome back, Ms. Yamada. How was the business trip to Kyoto?",
+    "ja": "お帰りなさい、山田さん。京都への出張はいかがでしたか？"
+  },
+  {
+    "start": 4.54,
+    "end": 10.0,
+    "en": "Everything went well until the last minute. I just missed my flight back.",
+    "ja": "最後の最後までは順調だったんですが、帰りの便にぎりぎりで乗り遅れてしまって。"
+  },
+  {
+    "start": 10.0,
+    "end": 16.54,
+    "en": "Oh, that’s too bad. You should have called your secretary’s team. What happened?",
+    "ja": "それは大変でしたね。秘書チームに連絡すべきでしたよ。何があったんですか？"
+  },
+  {
+    "start": 16.54,
+    "end": 25.6,
+    "en": "Well, the airline gave my seat to somebody else by accident. So they put me on the next flight for free.",
+    "ja": "航空会社が手違いで私の席を別の人に渡してしまっていて。そのため、次の便に無料で振り替えてくれました。"
+  }
+]

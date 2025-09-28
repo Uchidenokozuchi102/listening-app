@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.14,
+    "en": "Dear passengers, the next stop on this sightseeing bus is Appleville Castle in about fifteen minutes.",
+    "ja": "乗客の皆さま、この観光バスの次の停留所は約15分後、アップルビル城です。"
+  },
+  {
+    "start": 8.14,
+    "end": 12.0,
+    "en": "Once you get off the bus, please enjoy the fresh air.",
+    "ja": "下車後は、新鮮な空気をお楽しみください。"
+  },
+  {
+    "start": 12.0,
+    "end": 18.02,
+    "en": "You may want to take photos with the castle against the beautiful green in the background.",
+    "ja": "美しい緑を背景に、お城と一緒に写真を撮るのもおすすめです。"
+  },
+  {
+    "start": 18.02,
+    "end": 23.88,
+    "en": "We will also have time to enjoy a picnic lunch in the gardens behind the castle.",
+    "ja": "お城の裏手の庭園では、ピクニックランチの時間も取ります。"
+  },
+  {
+    "start": 23.88,
+    "end": 28.52,
+    "en": "Sandwiches are available at five dollars each.",
+    "ja": "サンドイッチは1つ5ドルでお求めいただけます。"
+  }
+]

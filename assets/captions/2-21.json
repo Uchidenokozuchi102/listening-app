@@ -1,0 +1,38 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.48,
+    "en": "Attention, all students.",
+    "ja": "学生の皆さんにお知らせします。"
+  },
+  {
+    "start": 2.48,
+    "end": 6.72,
+    "en": "Some students’ cars are parked in the visitor spaces.",
+    "ja": "来訪者用スペースに学生の車が駐車されています。"
+  },
+  {
+    "start": 6.72,
+    "end": 13.8,
+    "en": "However, these spaces are for people visiting our campus for business and other purposes.",
+    "ja": "これらのスペースは、業務その他の目的で本学を訪れる方のためのものです。"
+  },
+  {
+    "start": 13.8,
+    "end": 17.84,
+    "en": "Students are not allowed to park in those spaces.",
+    "ja": "学生はそこに駐車することはできません。"
+  },
+  {
+    "start": 17.84,
+    "end": 24.22,
+    "en": "To avoid getting a parking ticket, please move your car by the end of the day.",
+    "ja": "駐車違反の切符を切られないよう、本日中に車を移動してください。"
+  },
+  {
+    "start": 24.22,
+    "end": 26.16,
+    "en": "Thank you.",
+    "ja": "ご協力ありがとうございます。"
+  }
+]

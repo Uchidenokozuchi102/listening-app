@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.44,
+    "en": "Andy’s Auto Shop.",
+    "ja": "アンディーズ・オートショップです。"
+  },
+  {
+    "start": 2.44,
+    "end": 10.32,
+    "en": "Hi. I’d like to have my car painted. Can you tell me how long it would take and when you could do it?",
+    "ja": "こんにちは。車の塗装をお願いしたいのですが、所要日数と、いつ対応できるか教えていただけますか？"
+  },
+  {
+    "start": 10.32,
+    "end": 14.8,
+    "en": "It takes two days, but we can’t do it until next month.",
+    "ja": "2日かかりますが、作業できるのは来月になります。"
+  },
+  {
+    "start": 14.8,
+    "end": 22.6,
+    "en": "Oh. I’d like to have it done sooner than that, so I’ll just try another place.",
+    "ja": "そうですか。それより早く仕上げたいので、別のところを当たってみます。"
+  }
+]

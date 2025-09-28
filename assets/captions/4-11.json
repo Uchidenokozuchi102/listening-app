@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.0,
+    "en": "Wow, this teahouse has a lot of types of tea to choose from. I don’t know which one to buy.",
+    "ja": "わあ、このお茶屋さん、種類がすごく多いね。どれを買うか迷っちゃう。"
+  },
+  {
+    "start": 8.0,
+    "end": 12.8,
+    "en": "This is the one I bought for you last time. You have tried it, right?",
+    "ja": "これ、この前君に買ってあげたやつだよ。もう試したよね？"
+  },
+  {
+    "start": 12.8,
+    "end": 20.04,
+    "en": "Oh, the tea that I could taste some fruits in! It was almost like eating dessert. I loved it.",
+    "ja": "ああ、フルーツの風味が感じられたお茶！デザートを食べてるみたいだった。すごく気に入ったよ。"
+  },
+  {
+    "start": 20.04,
+    "end": 24.52,
+    "en": "OK, then we should get some of this one again.",
+    "ja": "じゃあ、今回もそれを買おう。"
+  }
+]

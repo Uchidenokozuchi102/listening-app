@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.94,
+    "en": "Honey, did you reserve a table for dinner tonight?",
+    "ja": "ねえ、今夜の夕食の予約、取ってくれた？"
+  },
+  {
+    "start": 3.94,
+    "end": 9.86,
+    "en": "Ah, I forgot. I’ll call right away. I hope they still have a table.",
+    "ja": "あっ、忘れてた。すぐ電話するよ。まだ空いてるといいけど。"
+  },
+  {
+    "start": 9.86,
+    "end": 17.62,
+    "en": "Don’t worry about it. Let’s have a nice meal delivered from the new Italian restaurant we talked about before.",
+    "ja": "気にしないで。前に話してた新しいイタリアンからデリバリーを頼んで、ゆっくり食べようよ。"
+  },
+  {
+    "start": 17.62,
+    "end": 24.24,
+    "en": "If that’s OK with you. I promise I’ll take you out next week to make up for this.",
+    "ja": "それでよければ。埋め合わせに、来週は必ず外食に連れていくよ。"
+  }
+]

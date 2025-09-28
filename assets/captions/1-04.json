@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.36,
+    "en": "Welcome to Goodwell’s Garden Center. Can I help you find something today?",
+    "ja": "グッドウェルズ・ガーデンセンターへようこそ。今日は何かお探しですか？"
+  },
+  {
+    "start": 7.36,
+    "end": 13.86,
+    "en": "Yes. I’ve never tried gardening before, but I’m thinking of planting some vegetables this year.",
+    "ja": "はい。園芸は初めてなんですが、今年は野菜を植えてみようと思っていて。"
+  },
+  {
+    "start": 13.86,
+    "end": 21.76,
+    "en": "OK. Follow me, and I’ll show you where we keep the seeds and gardening equipment. Do you know what you want to grow yet?",
+    "ja": "ではこちらへ。種と園芸用品のコーナーをご案内します。育てたいものはもう決まっていますか？"
+  },
+  {
+    "start": 21.76,
+    "end": 28.2,
+    "en": "I haven’t decided on everything, but I definitely want to try growing tomatoes.",
+    "ja": "すべては決めていませんが、トマトはぜひ育ててみたいです。"
+  }
+]

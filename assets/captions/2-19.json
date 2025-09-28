@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.02,
+    "en": "A sonic boom is a loud sound produced when an airplane goes faster than the speed of sound.",
+    "ja": "ソニックブームとは、飛行機が音速より速く飛ぶときに生じる大きな音のことです。"
+  },
+  {
+    "start": 8.02,
+    "end": 16.62,
+    "en": "This sound can surprise people living nearby, so planes are not allowed to fly at this speed over land.",
+    "ja": "この音は近隣の人々を驚かせるため、陸上ではその速度での飛行は認められていません。"
+  },
+  {
+    "start": 16.62,
+    "end": 24.84,
+    "en": "However, several companies are trying to create quieter airplanes that do not make a loud sonic boom.",
+    "ja": "しかし、騒音の小さい、つまり大きなソニックブームを発生させない飛行機を開発しようとしている企業がいくつかあります。"
+  },
+  {
+    "start": 24.84,
+    "end": 32.2,
+    "en": "If they succeed, the time needed to travel long distances could be reduced.",
+    "ja": "成功すれば、長距離移動にかかる時間を短縮できるかもしれません。"
+  }
+]

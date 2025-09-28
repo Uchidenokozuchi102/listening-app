@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.0,
+    "end": 0.96,
+    "en": "Hello?",
+    "ja": "もしもし？"
+  },
+  {
+    "start": 0.96,
+    "end": 5.78,
+    "en": "Hi, Debbie. It’s Dad. How’s everything going in Korea?",
+    "ja": "やあ、デビー。お父さんだよ。韓国での生活はどうだい？"
+  },
+  {
+    "start": 5.78,
+    "end": 10.62,
+    "en": "Good. My job’s going well, and everyone’s really nice.",
+    "ja": "いい感じだよ。仕事もうまくいってるし、みんな本当に親切。"
+  },
+  {
+    "start": 10.62,
+    "end": 16.78,
+    "en": "Great. By the way, what are you doing about food? Are you eating out a lot?",
+    "ja": "それはよかった。ところで食事はどうしてる？外食が多いのかい？"
+  },
+  {
+    "start": 16.78,
+    "end": 26.68,
+    "en": "I often do. But recently I’ve learned how to make some Korean dishes. I’ve been cooking my own food a couple of times a week.",
+    "ja": "よく外食するよ。でも最近、韓国料理をいくつか作れるようになって、週に2回くらいは自炊してるの。"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.54,
+    "en": "Hello. Henry Allen speaking.",
+    "ja": "もしもし。ヘンリー・アレンです。"
+  },
+  {
+    "start": 3.54,
+    "end": 15.18,
+    "en": "Hello, Mr. Allen. This is Computer Plaza. We’ve checked your computer. It’ll cost about three hundred dollars to repair it and replace the hard drive.",
+    "ja": "アレン様、こちらコンピュータ・プラザです。お預かりしたパソコンを点検いたしました。修理とハードドライブ交換で約300ドルかかります。"
+  },
+  {
+    "start": 15.18,
+    "end": 23.04,
+    "en": "Three hundred dollars! That’s a lot for an old computer. I think I’ll just buy a new one instead.",
+    "ja": "300ドル！古いパソコンにしては高いな。代わりに新しいのを買うことにします。"
+  },
+  {
+    "start": 23.04,
+    "end": 29.84,
+    "en": "OK. We can recycle your old computer for free if you buy a new one here.",
+    "ja": "かしこまりました。こちらで新しいパソコンをご購入いただければ、古いものは無料でリサイクルいたします。"
+  }
+]

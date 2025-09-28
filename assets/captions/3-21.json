@@ -1,0 +1,38 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.52,
+    "en": "Jane wanted to learn Chinese to use it at work.",
+    "ja": "ジェーンは仕事で使うために中国語を学びたいと思っていました。"
+  },
+  {
+    "start": 4.52,
+    "end": 9.94,
+    "en": "Every day, she went to classes at the community center after work.",
+    "ja": "彼女は毎日、仕事の後にコミュニティセンターのクラスに通いました。"
+  },
+  {
+    "start": 9.94,
+    "end": 16.1,
+    "en": "She practiced Chinese characters and listened to some audio on the train.",
+    "ja": "電車の中では漢字の練習をしたり、音声教材を聞いたりしました。"
+  },
+  {
+    "start": 16.1,
+    "end": 21.58,
+    "en": "Her favorite way of studying was talking with Chinese people online.",
+    "ja": "いちばん好きな学習法は、オンラインで中国の人たちと会話することでした。"
+  },
+  {
+    "start": 21.58,
+    "end": 26.72,
+    "en": "She helped them with English, and they helped her with Chinese in return.",
+    "ja": "彼女は英語を手伝い、その代わりに相手は中国語を教えてくれました。"
+  },
+  {
+    "start": 26.72,
+    "end": 32.56,
+    "en": "Now, she can help Chinese guests check in and check out.",
+    "ja": "今では、中国人の宿泊客のチェックインやチェックアウトを手伝えようになりました。"
+  }
+]

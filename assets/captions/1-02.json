@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.06,
+    "en": "Hey, David, who’s that man talking to the company president?",
+    "ja": "ねえデイビッド、社長と話しているあの男性は誰？"
+  },
+  {
+    "start": 8.06,
+    "end": 14.8,
+    "en": "Oh, hi, Alice. That’s Jack Jefferson. He’s the new manager. He’s starting today.",
+    "ja": "あ、アリス。あれはジャック・ジェファソン。新しいマネージャーだよ。今日から勤務なんだ。"
+  },
+  {
+    "start": 14.8,
+    "end": 20.4,
+    "en": "I’m surprised to hear that. I thought the new manager was supposed to be a woman.",
+    "ja": "それは意外ね。新しいマネージャーは女性だって聞いてたけど。"
+  },
+  {
+    "start": 20.4,
+    "end": 25.68,
+    "en": "Yeah. But that person decided not to accept the offer.",
+    "ja": "うん。でもその人はオファーを受けないことにしたんだ。"
+  }
+]

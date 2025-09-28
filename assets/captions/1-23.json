@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.18,
+    "en": "Due to construction, 14th Street will be closed all weekend.",
+    "ja": "工事のため、14番街は週末の間ずっと通行止めになります。"
+  },
+  {
+    "start": 7.18,
+    "end": 10.06,
+    "en": "The sidewalks will be closed as well.",
+    "ja": "歩道も閉鎖されます。"
+  },
+  {
+    "start": 10.06,
+    "end": 12.4,
+    "en": "Please avoid the area.",
+    "ja": "周辺地域は避けてください。"
+  },
+  {
+    "start": 12.4,
+    "end": 18.54,
+    "en": "To access Forest Park, please take the subway which will run all weekend.",
+    "ja": "フォレスト・パークへは、週末も運行している地下鉄をご利用ください。"
+  },
+  {
+    "start": 18.54,
+    "end": 25.68,
+    "en": "You can rent bicycles at the park, so feel free to enjoy the park’s bike paths.",
+    "ja": "公園では自転車のレンタルが可能ですので、園内のサイクリングコースをぜひお楽しみください。"
+  }
+]

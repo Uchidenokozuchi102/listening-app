@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.3,
+    "en": "Claire wants to find a new job.",
+    "ja": "クレアは新しい仕事を見つけたいと考えています。"
+  },
+  {
+    "start": 3.3,
+    "end": 10.98,
+    "en": "She looked at job ads online and saw an ad for a job with a start-up AI company.",
+    "ja": "オンラインで求人広告を見て、AIのスタートアップ企業の募集を見つけました。"
+  },
+  {
+    "start": 10.98,
+    "end": 15.42,
+    "en": "Claire sent her résumé to the company last week.",
+    "ja": "クレアは先週、その会社に履歴書を送りました。"
+  },
+  {
+    "start": 15.42,
+    "end": 18.84,
+    "en": "Yesterday, she had an interview.",
+    "ja": "昨日、面接を受けました。"
+  },
+  {
+    "start": 18.84,
+    "end": 25.68,
+    "en": "The interview went well, so she hopes to have a new job next month.",
+    "ja": "面接はうまくいったので、来月には新しい仕事に就けることを期待しています。"
+  }
+]

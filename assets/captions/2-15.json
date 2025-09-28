@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 9.48,
+    "en": "Don, I’d like you to translate this Chinese document today. It’s from our Beijing office.",
+    "ja": "ドン、今日中にこの中国語の書類を訳してほしいの。北京オフィスから来たものよ。"
+  },
+  {
+    "start": 9.48,
+    "end": 20.68,
+    "en": "OK, Ms. Kent. Wow, this is long! I may have to work overtime to finish it. I still have to do the meeting preparation you asked me to do.",
+    "ja": "わかりました、ケントさん。わっ、長いですね！仕上げるには残業が必要かもしれません。頼まれている会議の準備もまだあるので。"
+  },
+  {
+    "start": 20.68,
+    "end": 28.98,
+    "en": "Well, I really need you to finish the translation by this evening, so I’ll get someone else to help with the meeting preparation.",
+    "ja": "そうね、翻訳は今晩までにどうしても仕上げてほしいから、会議の準備は別の人に手伝ってもらうわ。"
+  },
+  {
+    "start": 28.98,
+    "end": 31.8,
+    "en": "All right. Thanks.",
+    "ja": "了解です。ありがとうございます。"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.22,
+    "en": "Hi, Lauren. I’m running late. I think I’ll take the next train.",
+    "ja": "やあ、ローレン。ちょっと遅れそう。次の電車に乗るよ。"
+  },
+  {
+    "start": 4.22,
+    "end": 10.94,
+    "en": "OK. I’m on the train right now. I’ll let others know that you’re going to be a little late.",
+    "ja": "わかった。私は今、電車に乗ってるところ。みんなには、あなたが少し遅れるって伝えておくね。"
+  },
+  {
+    "start": 10.94,
+    "end": 16.04,
+    "en": "That will be great. Tell them to wait in the restaurant and order first.",
+    "ja": "助かる。レストランで待ってて、先に注文しておいてって伝えて。"
+  },
+  {
+    "start": 16.04,
+    "end": 20.04,
+    "en": "Sure. I’ll order your steak for you then.",
+    "ja": "了解。じゃあ、あなたのステーキも注文しておくね。"
+  }
+]

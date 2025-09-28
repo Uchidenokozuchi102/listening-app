@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.34,
+    "en": "Do you think we can arrive on time for the speech contest?",
+    "ja": "スピーチコンテスト、時間どおりに着けるかな？"
+  },
+  {
+    "start": 6.34,
+    "end": 11.86,
+    "en": "We might miss the first two people. We should arrive by Keita’s turn.",
+    "ja": "最初の二人には間に合わないかも。圭太の番までには着けるはず。"
+  },
+  {
+    "start": 11.86,
+    "end": 17.0,
+    "en": "I’m a bit worried that we might interrupt the speaker when we enter the room.",
+    "ja": "入室するときに、発表者の邪魔にならないかちょっと心配だな。"
+  },
+  {
+    "start": 17.0,
+    "end": 23.68,
+    "en": "That’s true. There should be someone outside the door to let us in at the right moment.",
+    "ja": "そうだね。ドアの外に、いいタイミングで入れてくれる人がいるはずだよ。"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 7.66,
+    "en": "Hi, Mr. Ito. Can I ask you about the final class presentation?",
+    "ja": "こんにちは、伊藤先生。期末のクラス発表について伺ってもいいですか？"
+  },
+  {
+    "start": 7.66,
+    "end": 10.26,
+    "en": "Sure, Catherine. What about it?",
+    "ja": "いいですよ、キャサリン。どうしました？"
+  },
+  {
+    "start": 10.26,
+    "end": 21.4,
+    "en": "You said that it would be a group project. So, if one of the members is absent on the day of the presentation, can the rest of the group receive a grade?",
+    "ja": "グループ課題だとおっしゃっていましたよね。当日、メンバーの一人が欠席した場合、残りのメンバーは成績をもらえますか？"
+  },
+  {
+    "start": 21.4,
+    "end": 28.56,
+    "en": "You will receive a grade, but the other members of the group must cover that person’s part.",
+    "ja": "成績はつけますが、その人の担当分は他のメンバーがカバーしなければなりません。"
+  }
+]

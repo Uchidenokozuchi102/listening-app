@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.52,
+    "en": "Hello. Dolly speaking.",
+    "ja": "もしもし。ドリーです。"
+  },
+  {
+    "start": 3.52,
+    "end": 15.8,
+    "en": "Hi, Dolly. It’s Bob. Thanks for inviting me to your party last night. I had a great time, but I was wondering if I left my camera at your apartment. Have you seen it?",
+    "ja": "やあ、ドリー。ボブだよ。昨夜はパーティーに招待してくれてありがとう。すごく楽しかった。でも、カメラを君のアパートに置き忘れたかもって思ってさ。見かけなかった？"
+  },
+  {
+    "start": 15.8,
+    "end": 21.52,
+    "en": "I don’t think so, Bob. I’ve found a jacket, but nothing else.",
+    "ja": "たぶんないと思う、ボブ。上着は見つけたけど、それ以外は何も。"
+  },
+  {
+    "start": 21.52,
+    "end": 29.52,
+    "en": "Well, I guess I’ll keep looking for it. I’ve already checked my house and car. Thanks, anyway.",
+    "ja": "そっか。じゃあ引き続き探してみるよ。家と車はもう確認したんだ。ともかくありがとう。"
+  }
+]

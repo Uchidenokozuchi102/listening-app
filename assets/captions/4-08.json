@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.24,
+    "en": "Hey, Beth. How’s your garden this summer?",
+    "ja": "やあ、ベス。今年の庭の調子はどう？"
+  },
+  {
+    "start": 3.24,
+    "end": 13.18,
+    "en": "Not so great, Frank. We haven’t been getting much rain, so my tomatoes and peppers aren’t growing well. It’s gotten even worse this month.",
+    "ja": "あまりよくないの、フランク。雨が少なくて、トマトもピーマンも育ちが悪いのよ。今月に入ってさらにひどくなったわ。"
+  },
+  {
+    "start": 13.18,
+    "end": 17.74,
+    "en": "Yeah. My wife and I are having the same problem with our garden.",
+    "ja": "だよね。うちも妻と同じ問題で困ってるよ。"
+  },
+  {
+    "start": 17.74,
+    "end": 21.84,
+    "en": "It’s a shame. I hope it rains soon.",
+    "ja": "残念だわ。早く雨が降るといいんだけど。"
+  }
+]

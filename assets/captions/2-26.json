@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.06,
+    "en": "Emma wanted to learn to draw.",
+    "ja": "エマは絵を習いたいと思っていました。"
+  },
+  {
+    "start": 3.06,
+    "end": 13.0,
+    "en": "There were two art classes near her house, one at a local college and the other at the local community center.",
+    "ja": "家の近くに二つの美術クラスがあり、一つは地元のカレッジ、もう一つは地域のコミュニティセンターで行われていました。"
+  },
+  {
+    "start": 13.0,
+    "end": 21.7,
+    "en": "Although the college class seemed more interesting, the community center class was cheaper and met more often.",
+    "ja": "カレッジのクラスのほうが面白そうでしたが、コミュニティセンターのクラスのほうが安く、開催回数も多いものでした。"
+  },
+  {
+    "start": 21.7,
+    "end": 29.84,
+    "en": "Emma wanted to take more classes, so she decided to take the class at the community center.",
+    "ja": "たくさん受講したかったエマは、コミュニティセンターのクラスに決めました。"
+  }
+]

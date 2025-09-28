@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.62,
+    "en": "Excuse me. I’m interested in getting some tropical fish.",
+    "ja": "すみません。熱帯魚を飼ってみたいんですが。"
+  },
+  {
+    "start": 4.62,
+    "end": 8.4,
+    "en": "Sure, ma’am. Is there any kind that you’re interested in?",
+    "ja": "かしこまりました。ご希望の種類はありますか？"
+  },
+  {
+    "start": 8.4,
+    "end": 16.06,
+    "en": "Well, honestly, I don’t know anything about fish. I’d like to get some that are easy to take care of, though.",
+    "ja": "ええと、正直、魚のことは何もわからなくて。ただ、世話が簡単なものがいいです。"
+  },
+  {
+    "start": 16.06,
+    "end": 25.4,
+    "en": "How about these? They’re from Brazil. Not only are they pretty, but they’re also quite easy to look after.",
+    "ja": "こちらはいかがですか？ブラジル産です。見た目がきれいなだけでなく、お世話もわりと簡単ですよ。"
+  }
+]

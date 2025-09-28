@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.0,
+    "en": "Debbie, you used to live in Japan, right? Could you help me with something?",
+    "ja": "デビー、日本に住んでたことあるよね？ちょっと相談に乗ってくれる？"
+  },
+  {
+    "start": 6.0,
+    "end": 8.02,
+    "en": "Sure. What is it?",
+    "ja": "いいよ。何？"
+  },
+  {
+    "start": 8.02,
+    "end": 15.4,
+    "en": "Well, I want to send a letter to a friend in Japan, but I don’t know how to write his address in Japanese.",
+    "ja": "日本の友達に手紙を送りたいんだけど、住所を日本語でどう書けばいいかわからなくて。"
+  },
+  {
+    "start": 15.4,
+    "end": 23.2,
+    "en": "Oh, just use English. If you write clearly, the Japanese post office will know where to send it.",
+    "ja": "英語で大丈夫だよ。はっきり書けば、日本の郵便局がちゃんと届けてくれるよ。"
+  }
+]

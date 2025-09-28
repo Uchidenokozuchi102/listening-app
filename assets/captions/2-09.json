@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.56,
+    "en": "Hi, Suzuno. I heard you were looking for an apartment. Have you found anything nice?",
+    "ja": "やあ、スズノ。部屋探ししてるって聞いたよ。いいの見つかった？"
+  },
+  {
+    "start": 6.56,
+    "end": 11.08,
+    "en": "Hi, Ken. I’m having a hard time finding one that I like.",
+    "ja": "こんにちは、ケン。気に入る物件がなかなか見つからなくて苦戦してるの。"
+  },
+  {
+    "start": 11.08,
+    "end": 14.74,
+    "en": "What are some conditions that you don’t want to give up?",
+    "ja": "譲れない条件って何があるの？"
+  },
+  {
+    "start": 14.74,
+    "end": 23.52,
+    "en": "Well, I want it to be within walking distance of work, but I can’t find one that’s within my budget.",
+    "ja": "そうね、職場から徒歩圏内がいいんだけど、予算内でそれに合うところが見つからないの。"
+  }
+]

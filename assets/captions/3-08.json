@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.94,
+    "en": "I’d like to learn to play an instrument. Can you play anything?",
+    "ja": "楽器を習いたいんだ。何か弾ける？"
+  },
+  {
+    "start": 3.94,
+    "end": 11.88,
+    "en": "I used to take piano lessons when I was a child, but I haven’t played since. What kind of instrument do you want to try?",
+    "ja": "子どもの頃はピアノを習ってたけど、その後は弾いてないな。どんな楽器をやってみたいの？"
+  },
+  {
+    "start": 11.88,
+    "end": 19.94,
+    "en": "Something small. I don’t think I have room for a piano in my home. Do you have any recommendations?",
+    "ja": "小さめのがいいな。家にピアノを置くスペースはなさそうだし。おすすめある？"
+  },
+  {
+    "start": 19.94,
+    "end": 25.96,
+    "en": "I’ve always liked the sound of the violin. The saxophone is nice, too.",
+    "ja": "私はずっとバイオリンの音が好き。サックスもいいよ。"
+  }
+]

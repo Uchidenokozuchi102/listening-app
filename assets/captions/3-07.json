@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.72,
+    "en": "How was your weekend?",
+    "ja": "週末どうだった？"
+  },
+  {
+    "start": 1.72,
+    "end": 10.32,
+    "en": "Oh, it was great. I went to the Silverton Jazz Festival with a friend. There were so many amazing bands.",
+    "ja": "とてもよかったよ。友だちとシルバートン・ジャズ・フェスティバルに行ってきたんだ。すごいバンドがたくさん出てたよ。"
+  },
+  {
+    "start": 10.32,
+    "end": 20.28,
+    "en": "I heard they had many famous musicians this year. I went last year, but I was a little disappointed. There were just local jazz bands.",
+    "ja": "今年は有名なミュージシャンがたくさん来たって聞いたよ。私は去年行ったけど、ちょっとがっかりだったの。地元のジャズバンドばかりで。"
+  },
+  {
+    "start": 20.28,
+    "end": 28.0,
+    "en": "Oh, that’s too bad. Actually, I thought this year’s festival was really wonderful.",
+    "ja": "それは残念だね。実は、今年のフェスは本当に素晴らしかったよ。"
+  }
+]

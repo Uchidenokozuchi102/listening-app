@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.0,
+    "end": 2.82,
+    "en": "May we have your attention, please?",
+    "ja": "お客様にご案内いたします。"
+  },
+  {
+    "start": 2.82,
+    "end": 11.38,
+    "en": "At this baseball stadium, the safety of the players and all of you is very important during the games.",
+    "ja": "この野球場では、試合中、選手と皆さまの安全を最優先しています。"
+  },
+  {
+    "start": 11.38,
+    "end": 18.9,
+    "en": "If balls come into the seating area, please do not throw them back or fight over them.",
+    "ja": "打球が客席エリアに入った場合、投げ返したり、取り合いをしたりしないでください。"
+  },
+  {
+    "start": 18.9,
+    "end": 26.56,
+    "en": "If you find a ball that has entered the seating area, please report it to the nearest staff member.",
+    "ja": "客席に飛び込んだボールを見つけたら、最寄りのスタッフにお知らせください。"
+  },
+  {
+    "start": 26.56,
+    "end": 31.44,
+    "en": "We will exchange it for a special baseball item.",
+    "ja": "特別な野球グッズと交換いたします。"
+  }
+]

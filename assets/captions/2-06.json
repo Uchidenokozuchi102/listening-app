@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 8.46,
+    "en": "Honey, the dishes on this menu look delicious. What are you going to order?",
+    "ja": "ねえ、このメニューの料理どれもおいしそうだね。何を頼む？"
+  },
+  {
+    "start": 8.46,
+    "end": 15.56,
+    "en": "I’m not sure. The steak with mushrooms looks good, but so does the vegetarian platter.",
+    "ja": "まだ決められないな。マッシュルーム添えのステーキもおいしそうだし、ベジタリアンプレートも良さそう。"
+  },
+  {
+    "start": 15.56,
+    "end": 23.8,
+    "en": "I’ve been thinking about getting both of those dishes, too. Why don’t we get one of each and split them with each other?",
+    "ja": "僕もその二つで迷ってたんだ。片方ずつ頼んでシェアしない？"
+  },
+  {
+    "start": 23.8,
+    "end": 26.2,
+    "en": "Great idea!",
+    "ja": "いいね、その案！"
+  }
+]

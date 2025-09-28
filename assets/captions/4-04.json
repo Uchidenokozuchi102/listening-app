@@ -1,0 +1,32 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.04,
+    "en": "Berkshire History Museum.",
+    "ja": "バークシャー歴史博物館です。"
+  },
+  {
+    "start": 3.04,
+    "end": 9.1,
+    "en": "Hello. What are the advantages of getting a year-long membership to the museum?",
+    "ja": "こんにちは。年間会員になるメリットを教えてください。"
+  },
+  {
+    "start": 9.1,
+    "end": 15.08,
+    "en": "Well, you get free admission to the museum for one year and a discount at the gift shop.",
+    "ja": "はい、1年間の入館料が無料になり、ギフトショップの割引も受けられます。"
+  },
+  {
+    "start": 15.08,
+    "end": 20.62,
+    "en": "OK. That sounds pretty good. Can I buy a membership on the phone?",
+    "ja": "なるほど、良さそうですね。会員は電話で申し込めますか？"
+  },
+  {
+    "start": 20.62,
+    "end": 28.84,
+    "en": "I’m sorry, but you’ll need to come down to the museum office. We have to take your picture for the membership card.",
+    "ja": "申し訳ありませんが、博物館の事務所までお越しいただく必要があります。会員証用に写真撮影が必要なんです。"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.46,
+    "en": "Hi Anna. Are you calling about our dinner plans?",
+    "ja": "やあ、アンナ。夕食の件で電話？"
+  },
+  {
+    "start": 4.46,
+    "end": 12.76,
+    "en": "Yeah, I have to work a little late tonight. Can you change our reservation from 6 p.m. to 8 p.m.?",
+    "ja": "うん。今夜ちょっと残業になりそう。予約、6時から8時に変更できる？"
+  },
+  {
+    "start": 12.76,
+    "end": 19.42,
+    "en": "I can try. The restaurant is busy on Friday nights. They might not be able to do it.",
+    "ja": "やってみるよ。あの店、金曜の夜は混むから、対応できないかもしれない。"
+  },
+  {
+    "start": 19.42,
+    "end": 24.88,
+    "en": "Please see what you can do. Call and let me know what happens.",
+    "ja": "できるだけお願い。どうなったか電話で教えてね。"
+  }
+]
